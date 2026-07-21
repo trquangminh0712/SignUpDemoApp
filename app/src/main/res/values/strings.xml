@@ -1,3 +1,13 @@
 <resources>
     <string name="app_name">SignUpDemoApp</string>
+    <string name="create_account">Create Account</string>
+    <string name="secure_your_data_with_military_grade_encryption">Secure your data with military-grade encryption.</string>
+    <string name="full_name">full name</string>
+    <string name="tran_quang_minh">Tran Quang Minh</string>
+    <string name="email">Email</string>
+
+    <string name="email_name">name@company.com</string>
+    <string name="password">password</string>
+    <string name="_07122008">07122008</string>
+    <string name="passwordhide">••••••••</string>
 </resources>
