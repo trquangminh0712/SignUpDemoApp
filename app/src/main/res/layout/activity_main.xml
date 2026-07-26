@@ -41,6 +41,7 @@
 
 
            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/txtName"
                android:layout_width="match_parent"
                android:layout_height="wrap_content"
                android:hint="@string/tran_quang_minh" />
@@ -92,6 +93,15 @@
                android:inputType="textPassword" />
 
        </com.google.android.material.textfield.TextInputLayout>
+       <Button
+           android:id="@+id/btnSignUp"
+           android:layout_width="match_parent"
+           android:layout_height="wrap_content"
+           android:text="@string/sign_up"
+           android:background="@color/blue"
+           android:layout_marginTop="30dp"
+           android:layout_marginStart="20dp"
+           android:layout_marginEnd="20dp"/>
        <TextView
            android:layout_width="wrap_content"
            android:layout_height="wrap_content"
